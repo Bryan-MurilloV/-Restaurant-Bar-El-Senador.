@@ -332,7 +332,7 @@ body {
 
 /*-----HISTORY-----*/
 
-.container-history{
+.container-history {
     background-color: #efefef;
 }
 
@@ -448,20 +448,106 @@ body {
 .content-history strong {
     color: var(--primary-color);
 }
+
 /*-----FOOTER-----*/
 
-footer{
+footer {
+    color: #efefef;
     background-color: var(--primary-color);
+    padding-top: 1rem;
 }
 
-.page-foot {
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    max-width: 1100px;
+    margin: 0 auto 1rem;
+}
+
+.footer-content h3 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.footer-logo {
+    text-align: center;
+}
+
+.footer-logo img {
+    width: 90px;
+}
+
+.footer-logo p {
+    color: #efefef;
+    line-height: 1.8;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+}
+
+.footer-column a {
+    color: #efefef;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.footer-column a:hover {
+    color: var(--terceary-color);
+}
+
+.footer-column p {
+    color: #efefef;
+    line-height: 1.7;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.socials span {
+    font-size: 3rem;
+    width: 4rem;
+    height: 4rem;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all .4s ease;
+}
+
+.socials span:hover {
+    background-color: var(--terceary-color);
+    color: #fff;
+}
+
+.footer-bottom {
+    border-top: 0.3rem solid var(--secundary-color);
     max-width: 120rem;
     margin: 0 auto;
     padding: 3rem 2rem;
     text-align: center;
 }
 
-.page-foot p {
+.footer-bottom div {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+.footer-bottom p {
     color: #fff;
     font-size: 1.4rem;
     margin-bottom: 0.8rem;
@@ -471,4 +557,9 @@ footer{
     color: #fff;
     font-size: 1.2rem;
     opacity: 0.85;
+}
+
+.footer-bottom a {
+    color: #efefef;
+    text-decoration: none;
 }
