@@ -450,11 +450,25 @@ body {
 }
 /*-----FOOTER-----*/
 
-footer {
+footer{
     background-color: var(--primary-color);
 }
 
+.page-foot {
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.page-foot p {
+    color: #fff;
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+}
+
 .page-foot span {
-    color: #ffff;
-    font-size: 1.3rem;
+    color: #fff;
+    font-size: 1.2rem;
+    opacity: 0.85;
 }
