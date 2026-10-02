@@ -213,15 +213,6 @@ body {
     box-shadow: 0 0 2px rgba(0, 0, 0, 0.8);
 }
 
-/*-----RESPONSIVE----*/
-@media (max-width: 768px) {
-    .container-categories {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 3rem;
-    }
-}
-
 .category-margarita {
     background-image: linear-gradient(#00000020, #00000040), url("img/Margarita.PNG");
     background-size: cover;
@@ -566,6 +557,88 @@ footer {
 /*-----FOOTER RESPONSIVE-----*/
 @media (max-width: 768px) {
 
+    /*-----HEADER Y NAVBAR-----*/
+    
+    .hero {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .container-logo {
+        margin: 0;
+    }
+
+    .container-logo img:first-child {
+        width: 180px;
+    }
+
+    .container-logo img:last-child {
+        width: 45px;
+        margin-left: 1rem;
+    }
+
+    .container-navbar {
+        width: 100%;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem 1.5rem;
+    }
+
+    .menu a {
+        font-size: 1.3rem;
+    }
+
+    .menu a.active {
+        padding: 0.4rem 0.8rem;
+    }
+
+    .container-categories {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+    }
+
+    /*-----GALLERY-----*/
+    .gallery {
+        padding: 0 1.5rem;
+    }
+
+    .gallery-images {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .gallery-images img {
+        width: 100%;
+        height: 20rem;
+        object-fit: cover;
+    }
+    
+    .gallery-Image-1,
+    .gallery-Image-2,
+    .gallery-Image-3,
+    .gallery-Image-4,
+    .gallery-Image-5 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    
+    .gallery-Image-5 {
+        grid-column: 1 / -1;
+    }
+    
+    /*-----FOOTER----*/
+    
     .footer-content {
         grid-template-columns: repeat(2, 1fr);
         gap: 1.5rem;
