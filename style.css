@@ -746,7 +746,6 @@ footer {
     }
 
     .container-categories {
-        display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 3rem;
     }
@@ -777,6 +776,53 @@ footer {
         font-size: 1.8rem;
         padding: 0.8rem 2rem;
         margin-top: 1.5rem;
+    }
+    /*-----INFO-----*/
+
+    .container-info {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        padding: 4rem 1.5rem;
+    }
+
+    .info-image img {
+        height: 300px;
+    }
+
+    .info-text .heading-1 {
+        font-size: 3rem;
+        padding: 0;
+        text-align: left;
+    }
+
+    .info-text p {
+        font-size: 1.6rem;
+    }
+
+
+    /*-----COCTELS-----*/
+
+    .container-top-coctels .container-info {
+        grid-template-columns: 1fr;
+    }
+
+    .container-top-coctels .container-categories {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .container-top-coctels .card-category {
+        height: 22rem;
+    }
+
+    /*-----CATEGORIES-----*/
+
+    .card-category {
+        height: 25rem;
+    }
+
+    .card-category p {
+        font-size: 1.8rem;
     }
 
     /*-----GALLERY-----*/
@@ -809,6 +855,20 @@ footer {
         grid-column: 1 / -1;
     }
 
+    /*----- RESERVACIÓN -----*/
+
+    .reservation {
+        min-height: 400px;
+        padding: 3rem 1.5rem;
+    }
+
+    .reservation-content h2 {
+        font-size: 2.8rem;
+    }
+
+    .reservation-content p {
+        font-size: 1.4rem;
+    }
     /*-----HISTORY-----*/
     .history {
         padding: 4rem 1.5rem;
