@@ -25,6 +25,21 @@ html {
     margin: 0 auto;
 }
 
+.heading-1 {
+    color: var(--primary-color);
+    text-align: center;
+    font-weight: 500;
+    font-size: 4rem;
+}
+
+.heading-2{
+    color: var(--primary-color);
+    text-align: left;
+    font-weight: 100;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
 /*-----HEADER-----*/
 
 .container-hero {
@@ -94,14 +109,8 @@ html {
 }
 
 .menu a.active {
-    background-color: var(--secundary-color);
+    border-bottom: solid 3px #efefef;
     padding: 0.5rem 1rem;
-    border-radius: 2rem;
-}
-
-.menu a.active:hover {
-    background-color: var(--secundary-color);
-    color: var(--primary-color);
 }
 
 /*-----BANNER-----*/
@@ -177,22 +186,56 @@ body {
     background-color: #efefef;
 }
 
-/*-----TOP CATEGORIES-----*/
+/*-----INFO-----*/
 
-.heading-1 {
-    color: var(--primary-color);
-    text-align: center;
-    font-weight: 500;
-    font-size: 4rem;
-    padding: 1.5rem;
+.container-info {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
 }
+
+.info-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.info-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.info-text .heading-1 {
+    text-align: left;
+}
+
+.info-text p {
+    font-size: 2rem;
+    color: var(--dark-color);
+    opacity: 60%;
+}
+
+.info-text a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+
+/*-----TOP CATEGORIES-----*/
 
 .top-categories {
     display: flex;
     flex-direction: column;
     gap: 2rem;
     margin-bottom: 3rem;
-    padding: 0.5rem;
 }
 
 .container-categories {
@@ -202,7 +245,7 @@ body {
 }
 
 .card-category {
-    height: 28rem;
+    height: 30rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -211,63 +254,72 @@ body {
     padding: 1rem;
     gap: 2rem;
     box-shadow: 0 0 2px rgba(0, 0, 0, 0.8);
-}
-
-.category-margarita {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Margarita.PNG");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
-.category-mojito {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Mojito.PNG");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
 
-.category-mezcalita {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Mezcalita.PNG");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.category-pinagave {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Pinagave.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
+/*-----CATEGORIES-----*/
 
 .category-ceviche {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Ceviche_al_aguacte_2.PNG");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Ceviche_al_aguacte_2.PNG");
 }
 
 .category-chicharron {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Chicharron_camaron.PNG");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Chicharron_camaron.PNG");
 }
 
 .category-aguachile {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Aguachile_RibEye.JPEG");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Aguachile_RibEye.JPEG");
 }
 
 .category-camarones {
-    background-image: linear-gradient(#00000020, #00000040), url("img/Camarones_ajillo.PNG");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Camarones_ajillo.PNG");
 }
+
+
+/*-----COCTELS-----*/
+
+.category-margarita {
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Margarita.PNG");
+}
+
+.category-mojito {
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Mojito.PNG");
+}
+
+.category-mezcalita {
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Mezcalita.PNG");
+}
+
+.category-pinagave {
+    background-image: linear-gradient(#00000020, #00000040),
+    url("img/Pinagave.png");
+}
+
+.container-top-coctels {
+    background-color: #F3EFE6;
+}
+
+.container-top-coctels .container-categories {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.container-top-coctels .card-category {
+    height: 25rem;
+}
+
+
+/*-----TEXT CATEGORY-----*/
 
 .card-category p {
     font-size: 2.5rem;
@@ -277,7 +329,7 @@ body {
     margin-bottom: 1rem;
 }
 
-.card-category p:after {
+.card-category p::after {
     content: '';
     width: 2.5rem;
     height: 2px;
@@ -288,15 +340,50 @@ body {
     transform: translate(-50%, 50%);
 }
 
-/*.card-category span {
-    font-size: 1.6rem;
-    color: #ffff;
-    cursor: pointer;
+
+/*-----CATEGORIES HEADING-----*/
+
+.top-categories .heading-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
 }
 
-.card-category span:hover {
-    color: var(--terceary-color);
-}*/
+.top-categories .heading-1::before,
+.top-categories .heading-1::after {
+    content: "";
+    width: 60px;
+    height: 2px;
+    background-color: var(--primary-color);
+}
+
+
+/*-----BUTTON MENU-----*/
+
+.button-menu {
+    display: flex;
+    justify-content: center;
+}
+
+.button-menu a {
+    font-size: 2rem;
+    margin-top: 2rem;
+    text-decoration: none;
+    color: #ffff;
+    background-color: var(--primary-color);
+    display: inline-block;
+    padding: 1rem 3rem;
+    text-transform: uppercase;
+    border-radius: 2rem;
+    transition: background-color .4s ease, color .4s ease;
+}
+
+.button-menu a:hover {
+    background-color: var(--secundary-color);
+    color: var(--primary-color);
+}
+
 
 /*-----GALLERY-----*/
 
@@ -305,6 +392,7 @@ body {
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(2, 30rem);
     gap: 1.5rem;
+    margin-top: 1rem;
     margin-bottom: 3rem;
 }
 
@@ -316,8 +404,62 @@ body {
 }
 
 .gallery-Image-3 {
-    grid-column: 2/4;
-    grid-row: 1/3;
+    grid-column: 2 / 4;
+    grid-row: 1 / 3;
+}
+
+
+/*-----RESERVATION-----*/
+
+.reservation {
+    min-height: 500px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("img/Fachada_perfil.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffff;
+    border-bottom: solid 3px #ffff;
+}
+
+.reservation-content {
+    max-width: 700px;
+    padding: 2rem;
+}
+
+.reservation-content span {
+    font-size: 1rem;
+    letter-spacing: 3px;
+}
+
+.reservation-content h2 {
+    font-size: 3.5rem;
+    margin: 1rem 0;
+}
+
+.reservation-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.reservation-content a {
+    text-decoration: none;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 1rem 2rem;
+    border: 1px solid #ffff;
+    color: #ffff;
+    border-radius: 2rem;
+    transition: background-color .4s ease, color .4s ease;
+}
+
+.reservation-content a:hover {
+    background-color: #ffff;
+    color: var(--primary-color);
 }
 
 /*-----HISTORY-----*/
@@ -567,6 +709,8 @@ footer {
 
     .container-logo {
         margin: 0;
+        align-items: center;
+        justify-content: center;
     }
 
     .container-logo img:first-child {
@@ -688,7 +832,7 @@ footer {
     .img-top {
         width: 130px;
         height: 130px;
-        left: calc(50% - 145px);
+        left: calc(50% - 200px);
         top: 0;
     }
 
@@ -696,7 +840,7 @@ footer {
     .img-small {
         width: 130px;
         height: 130px;
-        left: calc(50% + 15px);
+        left: calc(50% + 70px);
         bottom: 0;
     }
 
