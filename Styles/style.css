@@ -32,7 +32,7 @@ html {
     font-size: 4rem;
 }
 
-.heading-2{
+.heading-2 {
     color: var(--primary-color);
     text-align: left;
     font-weight: 100;
@@ -44,7 +44,7 @@ html {
 
 .container-hero {
     background-color: var(--primary-color);
-   border-bottom: solid 3px #ffff;
+    border-bottom: solid 3px #ffff;
 }
 
 .hero {
@@ -581,6 +581,85 @@ body {
     color: var(--primary-color);
 }
 
+/*-----RESERVATIONS-----*/
+
+.main-reservation .heading-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.main-reservation .heading-1::before,
+.main-reservation .heading-1::after {
+    content: "";
+    width: 60px;
+    height: 2px;
+    background-color: var(--primary-color);
+}
+
+.reservation-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.btn-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.btn-whatsapp a {
+    display: flex;
+    background-color: var(--primary-color);
+    color: #ffff;
+    font-size: 3rem;
+    width: 100rem;
+    height: auto;
+    border-radius: 2rem;
+    border: solid 2px var(--primary-color);
+    justify-content: center;
+    padding: 1rem;
+    cursor: pointer;
+    transition: all .4s ease;
+}
+
+.btn-whatsapp a:hover{
+    border: solid 2px var(--primary-color);
+    background-color: #ffff;
+    color: var(--primary-color);
+}
+
+.day-info{
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.reservation-day-info{
+    padding: 4rem;
+    background-color: #F3EFE6;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.reservation-day-info span{
+    font-size: 3rem;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.reservation-day-info p{
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
 /*-----FOOTER-----*/
 
 footer {
@@ -748,6 +827,7 @@ footer {
     .container-categories {
         grid-template-columns: repeat(2, 1fr);
         gap: 3rem;
+        padding: 1rem;
     }
 
     /*-----BANNER-----*/
@@ -777,8 +857,8 @@ footer {
         padding: 0.8rem 2rem;
         margin-top: 1.5rem;
     }
-    /*-----INFO-----*/
 
+    /*-----INFO-----*/
     .container-info {
         grid-template-columns: 1fr;
         gap: 3rem;
@@ -801,7 +881,6 @@ footer {
 
 
     /*-----COCTELS-----*/
-
     .container-top-coctels .container-info {
         grid-template-columns: 1fr;
     }
@@ -816,7 +895,6 @@ footer {
     }
 
     /*-----CATEGORIES-----*/
-
     .card-category {
         height: 25rem;
     }
@@ -856,7 +934,6 @@ footer {
     }
 
     /*----- RESERVACIÓN -----*/
-
     .reservation {
         min-height: 400px;
         padding: 3rem 1.5rem;
@@ -869,6 +946,7 @@ footer {
     .reservation-content p {
         font-size: 1.4rem;
     }
+
     /*-----HISTORY-----*/
     .history {
         padding: 4rem 1.5rem;
