@@ -306,7 +306,7 @@ body {
 }
 
 .container-top-coctels {
-    background-color: #F3EFE6;
+    background-color: #f0f8ff;
 }
 
 .container-top-coctels .container-categories {
@@ -462,6 +462,95 @@ body {
     color: var(--primary-color);
 }
 
+/*-----MENUS-----*/
+.container-button {
+    position: relative;
+    left: 3rem;
+}
+
+.container-button button {
+    color: #f0f8ff;
+    background-color: transparent;
+    border: none;
+    font-size: 4rem;
+    gap: 1rem;
+}
+
+.container-menu {
+    width: 100%;
+    padding: 4rem 2rem;
+}
+
+.container-menu .heading-1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding-bottom: 2rem;
+}
+
+.container-menu .heading-1::before,
+.container-menu .heading-1::after{
+    content: "";
+    width: 60px;
+    height: 2px;
+    background-color: var(--primary-color);
+}
+
+.menu-viewer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*-----PAGINAS-----*/
+
+.menu-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.menu-images img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: solid 2px var(--primary-color);
+    border-radius: 3%;
+}
+
+/*-----CONTROLES-----*/
+
+.menu-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2.5rem;
+}
+
+.menu-controls button {
+    width: 4.5rem;
+    height: 4.5rem;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    color: #fff;
+    font-size: 1.8rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.menu-controls button:hover {
+    transform: scale(1.08);
+}
+
+#page-number {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
 /*-----HISTORY-----*/
 
 .container-history {
@@ -583,15 +672,20 @@ body {
 
 /*-----RESERVATIONS-----*/
 
-.main-reservation .heading-1 {
+.main-reservation .heading-2 {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 1.5rem;
+    padding-top: 1rem;
 }
 
-.main-reservation .heading-1::before,
-.main-reservation .heading-1::after {
+.main-reservation .heading-2 {
+    text-align: center;
+}
+
+.main-reservation .heading-2::before,
+.main-reservation .heading-2::after {
     content: "";
     width: 60px;
     height: 2px;
@@ -628,35 +722,46 @@ body {
     transition: all .4s ease;
 }
 
-.btn-whatsapp a:hover{
+.btn-whatsapp a:hover {
     border: solid 2px var(--primary-color);
     background-color: #ffff;
     color: var(--primary-color);
 }
 
-.day-info{
+.day-info {
+    display: flex;
     justify-content: center;
-    align-items: center;
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
+    gap: 2rem;
+    padding: 1REM;
 }
 
-.reservation-day-info{
-    padding: 4rem;
-    background-color: #F3EFE6;
+.reservation-day-info {
+    display: flex;
     align-items: center;
-    justify-content: center;
+    padding: 2rem 3rem;
+    background-color: #f0f8ff;
     text-align: center;
+    width: 40rem;
+    border: solid 2px var(--primary-color);
+    border-radius: 2rem;
 }
 
-.reservation-day-info span{
+.day-icon {
+    font-size: 3rem;
+    flex-shrink: 0;
+    color: var(--primary-color);
+    padding: 1rem;
+}
+
+.day-text span {
     font-size: 3rem;
     color: var(--primary-color);
     font-weight: 700;
 }
 
-.reservation-day-info p{
+.day-text p {
     font-size: 1.5rem;
+    gap: 0.5rem;
     color: var(--primary-color);
 }
 
@@ -955,6 +1060,20 @@ footer {
     .history-images {
         height: 300px;
         margin-bottom: 2rem;
+    }
+
+    /*-----MENUS-----*/
+    .container-button{
+        position: static;
+        transform: none;
+        order: 2;
+    }
+    .container-menu {
+        padding: 2rem 1rem;
+    }
+
+    .menu-images {
+        grid-template-columns: 1fr;
     }
 
     /*----- IMAGEN PRINCIPAL -----*/
