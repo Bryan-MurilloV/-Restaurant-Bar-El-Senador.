@@ -474,11 +474,34 @@ body {
     border: none;
     font-size: 4rem;
     gap: 1rem;
+    cursor: pointer;
 }
 
 .container-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
     width: 100%;
     padding: 4rem 2rem;
+}
+
+.section-menu{
+    width: 100%;
+    background-image: url("../img/Patron_de_Marca.svg");
+    background-position: center;
+    background-size: 900px;
+    background-repeat: repeat;
+}
+
+.title-menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f8ff;
+    border-radius: 2rem;
+    width: 40rem;
+    box-shadow:0 0 2px rgba(0, 0, 0, 0.8); ;
 }
 
 .container-menu .heading-1{
@@ -486,14 +509,16 @@ body {
     align-items: center;
     justify-content: center;
     gap: 1.5rem;
-    padding-bottom: 2rem;
+    height: 5rem;
+    font-weight: 600;
 }
 
 .container-menu .heading-1::before,
 .container-menu .heading-1::after{
     content: "";
     width: 60px;
-    height: 2px;
+    height: 5px;
+    border-radius: 2rem;
     background-color: var(--primary-color);
 }
 
@@ -568,7 +593,7 @@ body {
     margin: 0 auto;
 }
 
-/*-----IMÁGENES-----*/
+/*-----IMAGENES-----*/
 
 .history-images {
     position: relative;
