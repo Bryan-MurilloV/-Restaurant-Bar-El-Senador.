@@ -7,7 +7,7 @@ document.querySelectorAll('.container-categories').forEach(container => {
 
             cards.forEach(c => c.classList.remove('active'));
 
-            if (!isActive) {
+            if (isActive) {
                 container.classList.remove('has-active');
             } else {
                 card.classList.add('active');
