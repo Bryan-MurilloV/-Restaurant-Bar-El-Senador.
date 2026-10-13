@@ -262,22 +262,22 @@ body {
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-.container-categories:hover .card-category,
 .container-categories.has-active .card-category {
     opacity: 0.4;
 }
 
-.container-categories .card-category:hover,
 .container-categories .card-category.active {
     opacity: 1;
     transform: scale(1.08);
     z-index: 2;
 }
 
-.card-category:hover,
+.card-category {
+    transform: scale(1);
+}
+
 .card-category.active {
-    transform: scale(1.2);
-    overflow: hidden;
+    transform: scale(1.08);
 }
 
 .card-category p,
@@ -287,8 +287,6 @@ body {
     transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
-.card-category:hover p,
-.card-category:hover span,
 .card-category.active p,
 .card-category.active span {
     opacity: 1;
@@ -307,6 +305,23 @@ body {
     transform: translateY(0);
 }
 
+@media (hover: hover) {
+    .container-categories:hover .card-category {
+        opacity: 0.4;
+    }
+
+    .container-categories .card-category:hover {
+        opacity: 1;
+        transform: scale(1.2);
+        z-index: 2;
+    }
+
+    .card-category:hover p,
+    .card-category:hover span {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 /*-----CATEGORIES-----*/
 
