@@ -307,16 +307,6 @@ body {
     transform: translateY(0);
 }
 
-.container-categories:not(:hover):not(.has-active) .card-category {
-    opacity: 1;
-    transform: none;
-}
-
-.container-categories:not(:hover):not(.has-active) .card-category p,
-.container-categories:not(:hover):not(.has-active) .card-category span {
-    opacity: 0;
-    transform: translateY(10px);
-}
 
 /*-----CATEGORIES-----*/
 
