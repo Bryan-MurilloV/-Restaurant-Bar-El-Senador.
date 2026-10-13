@@ -262,30 +262,47 @@ body {
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
-.container-categories:hover .card-category {
+.container-categories:hover .card-category,
+.container-categories.has-active .card-category {
     opacity: 0.4;
 }
 
-.container-categories .card-category:hover {
+.container-categories .card-category:hover,
+.container-categories .card-category.active {
     opacity: 1;
     transform: scale(1.08);
     z-index: 2;
 }
 
-.card-category:hover {
+.card-category:hover,
+.card-category.active {
     transform: scale(1.2);
     overflow: hidden;
 }
 
 .card-category p,
-.card-category span{
+.card-category span {
     opacity: 0;
     transform: translateY(10px);
     transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
 .card-category:hover p,
-.card-category:hover span{
+.card-category:hover span,
+.card-category.active p,
+.card-category.active span {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.container-categories.has-active .card-category.active {
+    opacity: 1;
+    transform: scale(1.08);
+    z-index: 2;
+}
+
+.container-categories.has-active .card-category.active p,
+.container-categories.has-active .card-category.active span {
     opacity: 1;
     transform: translateY(0);
 }
@@ -350,7 +367,7 @@ body {
 
 /*-----TEXT CATEGORY-----*/
 
-.card-category p{
+.card-category p {
     font-size: 2.5rem;
     color: #efefef;
     text-transform: capitalize;
@@ -369,7 +386,7 @@ body {
     transform: translate(-50%, 50%);
 }
 
-.card-category span{
+.card-category span {
     font-size: 12px;
     color: #efefef;
     position: relative;
@@ -499,6 +516,7 @@ body {
 }
 
 /*-----MENUS-----*/
+
 .container-button {
     position: relative;
     left: 3rem;
