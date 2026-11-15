@@ -997,6 +997,123 @@ footer {
     text-decoration: none;
 }
 
+
+/* ===== PÁGINAS LEGALES ===== */
+
+.legal {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 5rem 3rem 7rem;
+    color: var(--dark-color);
+    font-family: "Outfit", sans-serif;
+    line-height: 1.8;
+}
+
+/*----- TÍTULO PRINCIPAL -----*/
+
+.legal h1 {
+    color: var(--primary-color);
+    font-size: 3.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+/*----- FECHA DE ACTUALIZACIÓN -----*/
+
+.legal .updated {
+    text-align: center;
+    color: var(--dark-color);
+    opacity: 0.65;
+    font-size: 1.4rem;
+    margin-bottom: 4rem;
+}
+
+/*----- SUBTÍTULOS -----*/
+
+.legal h2 {
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-top: 3.5rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 2px solid var(--secundary-color);
+}
+
+/*----- PÁRRAFOS -----*/
+
+.legal p {
+    color: var(--dark-color);
+    font-size: 1.6rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+/*----- LISTAS -----*/
+
+.legal ul {
+    margin: 1rem 0 2rem 2.5rem;
+    padding-left: 1rem;
+    list-style: disc;
+}
+
+.legal li {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    margin-bottom: 0.8rem;
+    padding-left: 0.5rem;
+}
+
+/*----- TEXTO DESTACADO -----*/
+
+.legal strong {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/*----- ENLACES -----*/
+
+.legal a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.legal a:hover {
+    color: var(--terceary-color);
+    text-decoration: underline;
+}
+
+/*----- DISEÑO RESPONSIVO -----*/
+
+@media (max-width: 768px) {
+    .legal {
+        padding: 3rem 2rem 5rem;
+    }
+
+    .legal h1 {
+        font-size: 2.8rem;
+    }
+
+    .legal h2 {
+        font-size: 1.9rem;
+    }
+
+    .legal p,
+    .legal li {
+        font-size: 1.5rem;
+        text-align: left;
+    }
+
+    .legal .updated {
+        margin-bottom: 3rem;
+    }
+}
+
+
 /*-----RESPONSIVE-----*/
 @media (max-width: 768px) {
 
