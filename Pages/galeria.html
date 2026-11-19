@@ -31,28 +31,46 @@
     </div>
 </header>
 
+<section class="gallery-banner">
+    <div class="content-banner">
+        <h2>Galería</h2>
+        <span>Momentos que se disfrutan en El Senador</span>
+    </div>
+</section>
+
 <main>
-    <section id="main-gallery" class="gallery">
-        <h1 class="heading-1">Galeria</h1>
-        <div class="gallery-images">
-            <img src="../img/Galeria_2.jpg" alt="Image-1" class="img-gallery-1">
-            <img src="../img/Galeria_3.jpg" alt="Image-2" class="img-gallery-2">
-            <img src="../img/Fondo_2.PNG" alt="Image-3" class="img-gallery-3">
-            <img src="../img/Galeria_10.jpg" alt="Image-4" class="img-gallery-4">
-            <img src="../img/Galeria_6.jpg" alt="Image-5" class="img-gallery-5">
-        </div>
+    <section class="gallery-filter">
+        <button class="filter active" data-filter="todos">
+            Todos
+        </button>
+        <button class="filter" data-filter="eventos">
+            Eventos especiales
+        </button>
+        <button class="filter" data-filter="musica">
+            Noches de música
+        </button>
+        <button class="filter" data-filter="gastronomia">
+            Gastronomía
+        </button>
+        <button class="filter" data-filter="mixologia">
+            Mixología
+        </button>
     </section>
-    
-    <section id="gastronomy-gallery" class="gallery">
-        <h1 class="heading-1">Encuentro Gastronomico</h1>
-        <div class="gallery-images">
-            <img src="../img/Galeria_2.jpg" alt="Image-1" class="img-gallery-1">
-            <img src="../img/Galeria_3.jpg" alt="Image-2" class="img-gallery-2">
-            <img src="../img/Fondo_2.PNG" alt="Image-3" class="img-gallery-3">
-            <img src="../img/Galeria_10.jpg" alt="Image-4" class="img-gallery-4">
-            <img src="../img/Galeria_6.jpg" alt="Image-5" class="img-gallery-5">
+
+    <div class="gallery-grid">
+        <div class="foto-item" data-category="todos">
+            <img src="../img/Fachada_perfil.jpg" alt="Todos">
         </div>
-    </section>
+        <div class="foto-item" data-category="todos">
+            <img src="../img/Ensalada_de_la_casa_2.JPEG" alt="Todos">
+        </div>
+        <div class="foto-item" data-category="eventos">
+            <img src="../img/Galeria_1.jpg" alt="Eventos">
+        </div>
+        <div class="foto-item" data-category="eventos">
+            <img src="../img/Galeria_8.jpg" alt="Eventos">
+        </div>
+    </div>
 </main>
 
 <footer class="footer">
@@ -78,7 +96,7 @@
             <a href="menu.html">Menú</a>
             <a href="reservaciones.html">Reservaciones</a>
             <a href="nosotros.html">Nosotros</a>
-            <a href="galeria.html#main-gallery">Galería</a>
+            <a href="galeria.html">Galería</a>
             <a href="#">Contacto</a>
             <a href="#">Facturación</a>
         </div>
@@ -105,11 +123,12 @@
         </p>
         <span>&copy; 2026 Restaurant & Bar El Senador · Todos los derechos reservados</span>
         <div>
-            <a href="../Pages/aviso-de-privacidad.html">Aviso de privacidad</a>
-            <a href="../Pages/terminos-condiciones.html">Términos y condiciones</a>
-            <a href="../Pages/politica-cookies.html">Política de cookies</a>
+            <a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+            <a href="terminos-condiciones.html">Términos y condiciones</a>
+            <a href="politica-cookies.html">Política de cookies</a>
         </div>
     </div>
 </footer>
+<script src="../Scripts/gallery.js"></script>
 </body>
 </html>
