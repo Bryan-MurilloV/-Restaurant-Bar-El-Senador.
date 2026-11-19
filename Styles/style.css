@@ -456,6 +456,83 @@ body {
 
 /*-----GALLERY-----*/
 
+.gallery-banner {
+    background-image: linear-gradient(100deg, #000000, #00000020),
+    url("../img/Salon.jpg");
+    height: 50rem;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.content-banner span{
+    display: flex;
+    color: #ffff;
+    font-size: 3rem;
+    margin-top: 2rem;
+    padding: 0.5rem;
+}
+
+.gallery-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 3rem 2rem;
+}
+
+.filter {
+    background-color: transparent;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 1.2rem 2.5rem;
+    border-radius: 2.5rem;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.filter:hover {
+    background-color: var(--primary-color);
+    color: #ffff;
+}
+
+.filter.active {
+    background-color: var(--primary-color);
+    color: #ffff;
+}
+
+@media (max-width: 600px) {
+    .gallery-filter {
+        gap: 1rem;
+        padding: 2rem 1rem;
+    }
+
+    .filter {
+        font-size: 1.3rem;
+        padding: 1rem 1.8rem;
+    }
+}
+
+.gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(auto-fill,auto);
+    gap: 1.5rem;
+    padding: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+.gallery-grid img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 2rem;
+}
+
 .gallery-images {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -1389,6 +1466,18 @@ footer {
         padding: 0 1.5rem;
     }
 
+    .gallery-grid{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 1rem;
+    }
+    
+    .gallery-grid img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
     .gallery-images {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -1484,16 +1573,16 @@ footer {
         border-bottom: none;
     }
 
-    .essence-text p{
+    .essence-text p {
         text-align: justify;
     }
 
-    .value-row{
+    .value-row {
         align-items: center;
         align-content: center;
     }
 
-    .value-row h4{
+    .value-row h4 {
         text-align: center;
     }
 
