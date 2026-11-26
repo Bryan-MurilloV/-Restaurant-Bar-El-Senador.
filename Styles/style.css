@@ -1426,6 +1426,40 @@ footer {
     }
 
     /*-----GALLERY-----*/
+    .overlay-img {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(4px);
+        -webkit-backdrop-filter: blur(4px);
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .overlay-img.activo {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .overlay-img img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+
+        transform: scale(0.8);
+        transition: transform 0.3s ease;
+    }
+
+    .overlay-img.activo img {
+        transform: scale(1);
+    }
+
     .gallery {
         padding: 0 1.5rem;
     }
