@@ -78,14 +78,28 @@ document.body.appendChild(overlay);
 
 document.querySelectorAll(".foto-item img").forEach(img => {
     img.addEventListener("click", () => {
-        if (esCelular.matches) {
-            imgGrande.src = img.src;
-            imgGrande.alt = img.alt;
+        if (!esCelular.matches) return;
+
+        imgGrande.onload = () => {
             overlay.classList.add("activo");
+            imgGrande.onload = null;
+        };
+
+        imgGrande.alt = img.alt;
+        imgGrande.src = img.src;
+
+        if (imgGrande.complete) {
+            imgGrande.onload();
         }
     });
 });
 
 overlay.addEventListener("click", () => {
     overlay.classList.remove("activo");
+});
+
+overlay.addEventListener("transitionend", (e) => {
+    if (e.target === overlay && !overlay.classList.contains("activo")) {
+        imgGrande.removeAttribute("src");
+    }
 });
