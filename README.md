@@ -74,7 +74,7 @@ Jamay, Jalisco, México.
 
 El proyecto utiliza Git y GitHub para administrar los cambios y mantener un historial del desarrollo.
 
-La rama principal es `main`.
+La rama principal es `master`.
 
 ---
 
