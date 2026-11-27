@@ -2,9 +2,9 @@
 
 :root {
     --primary-color: #1b3359;
-    --secundary-color: #8e98cd;
-    --terceary-color: #e25e25;
-    --background-color: #f6f0d6;
+    --secondary-color: #8e98cd;
+    --tertiary-color: #e25e25;
+    --background-color: #efefef;
     --dark-color: #151515;
 }
 
@@ -98,7 +98,7 @@ html {
 .menu a {
     text-decoration: none;
     font-size: 1.5rem;
-    color: #efefef;
+    color: var(--background-color);
     font-weight: 400;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -107,11 +107,11 @@ html {
 }
 
 .menu a:hover {
-    color: var(--secundary-color);
+    color: var(--secondary-color);
 }
 
 .menu a.active {
-    border-bottom: solid 3px #efefef;
+    border-bottom: solid 3px var(--background-color);
     padding: 0.5rem 1rem;
 }
 
@@ -135,7 +135,7 @@ html {
     background-position: center;
     display: flex;
     align-items: center;
-    border-bottom: solid 2px #efefef;
+    border-bottom: solid 2px var(--background-color);
 }
 
 .banner-night-menu {
@@ -146,7 +146,7 @@ html {
     background-position: center;
     display: flex;
     align-items: center;
-    border-bottom: solid 2px #efefef;
+    border-bottom: solid 2px var(--background-color);
 }
 
 .content-banner {
@@ -178,14 +178,14 @@ html {
 }
 
 .content-banner a:hover {
-    background-color: var(--terceary-color);
-    color: #efefef;
+    background-color: var(--tertiary-color);
+    color: var(--background-color);
 }
 
 /*-----BODY-----*/
 
 body {
-    background-color: #efefef;
+    background-color: var(--background-color);
 }
 
 /*-----INFO-----*/
@@ -260,6 +260,7 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     transition: transform 0.3s ease, opacity 0.3s ease;
+    transform: scale(1);
 }
 
 .container-categories.has-active .card-category {
@@ -270,10 +271,6 @@ body {
     opacity: 1;
     transform: scale(1.2);
     z-index: 2;
-}
-
-.card-category {
-    transform: scale(1);
 }
 
 .card-category.active {
@@ -385,7 +382,7 @@ body {
 
 .card-category p {
     font-size: 2.5rem;
-    color: #efefef;
+    color: var(--background-color);
     text-transform: capitalize;
     position: relative;
     margin-bottom: 1rem;
@@ -404,7 +401,7 @@ body {
 
 .card-category span {
     font-size: 12px;
-    color: #efefef;
+    color: var(--background-color);
     position: relative;
     text-align: center;
 }
@@ -449,7 +446,7 @@ body {
 }
 
 .button-menu a:hover {
-    background-color: var(--terceary-color);
+    background-color: var(--tertiary-color);
     color: var(--primary-color);
 }
 
@@ -466,7 +463,7 @@ body {
     align-items: center;
 }
 
-.content-banner span{
+.content-banner span {
     display: flex;
     color: #ffff;
     font-size: 3rem;
@@ -516,17 +513,17 @@ body {
     }
 }
 
-.gallery-grid{
+.gallery-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(auto-fill,auto);
+    grid-template-rows: repeat(auto-fill, auto);
     gap: 1.5rem;
     padding: 1rem;
     margin-top: 1rem;
     margin-bottom: 3rem;
 }
 
-.gallery-grid img{
+.gallery-grid img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -626,7 +623,7 @@ body {
 }
 
 .container-button button:hover {
-    color: var(--terceary-color);
+    color: var(--tertiary-color);
 }
 
 .container-menu {
@@ -646,7 +643,7 @@ body {
     background-color: #f0f8ff;
     border-radius: 2rem;
     width: 40rem;
-    box-shadow: 0 0 2px rgba(0, 0, 0, 0.8);;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.8);
 }
 
 .container-menu .heading-1 {
@@ -725,7 +722,7 @@ body {
 /*-----HISTORY-----*/
 
 .container-history {
-    background-color: #efefef;
+    background-color: var(--background-color);
 }
 
 .history {
@@ -843,7 +840,7 @@ body {
 .essence {
     position: relative;
     padding: 30px 7% 75px;
-    background: #efefef;
+    background: var(--background-color);
     color: #17263b;
     overflow: hidden;
 }
@@ -857,7 +854,7 @@ body {
 
 .essence-subtitle {
     display: block;
-    color: var(--terceary-color);
+    color: var(--tertiary-color);
     font-size: 1.2rem;
     letter-spacing: 4px;
     font-weight: 600;
@@ -885,7 +882,7 @@ body {
 
 .essence-header p {
     font-size: 1.5rem;
-    color: var(--secundary-color);
+    color: var(--secondary-color);
 }
 
 /*-----Distribución-----*/
@@ -906,11 +903,11 @@ body {
 }
 
 .essence-item:nth-child(odd) {
-    border-right: 3px solid var(--secundary-color);
+    border-right: 3px solid var(--secondary-color);
 }
 
 .essence-item:nth-child(-n+2) {
-    border-bottom: 3px solid var(--secundary-color);
+    border-bottom: 3px solid var(--secondary-color);
 }
 
 /*-----Iconos-----*/
@@ -934,7 +931,7 @@ body {
 
 .essence-number {
     display: block;
-    color: var(--terceary-color);
+    color: var(--tertiary-color);
     font-size: 1.2rem;
     letter-spacing: 3px;
     margin-bottom: 8px;
@@ -977,7 +974,7 @@ body {
 }
 
 .value-row p {
-    border-left: 3px solid var(--secundary-color);
+    border-left: 3px solid var(--secondary-color);
     padding-left: 15px;
     margin: 0;
     font-size: 1.35rem;
@@ -994,7 +991,7 @@ body {
     text-align: center;
 }
 
-.main-reservation .heading-1{
+.main-reservation .heading-1 {
     display: flex;
     padding: 0.5rem;
 }
@@ -1068,7 +1065,7 @@ body {
 /*-----FOOTER-----*/
 
 footer {
-    color: #efefef;
+    color: var(--background-color);
     background-color: var(--primary-color);
     padding-top: 1rem;
 }
@@ -1096,7 +1093,7 @@ footer {
 }
 
 .footer-logo p {
-    color: #efefef;
+    color: var(--background-color);
     line-height: 1.8;
 }
 
@@ -1108,17 +1105,17 @@ footer {
 }
 
 .footer-column a {
-    color: #efefef;
+    color: var(--background-color);
     text-decoration: none;
     text-transform: uppercase;
 }
 
 .footer-column a:hover {
-    color: var(--terceary-color);
+    color: var(--tertiary-color);
 }
 
 .footer-column p {
-    color: #efefef;
+    color: var(--background-color);
     line-height: 1.7;
 }
 
@@ -1130,7 +1127,7 @@ footer {
 }
 
 .socials a {
-    color: #efefef;
+    color: var(--background-color);
     font-size: 3rem;
     width: 5rem;
     height: 5rem;
@@ -1144,12 +1141,12 @@ footer {
 }
 
 .socials a:hover {
-    background-color: #efefef;
+    background-color: var(--background-color);
     color: #000;
 }
 
 .footer-bottom {
-    border-top: 0.3rem solid var(--secundary-color);
+    border-top: 0.3rem solid var(--secondary-color);
     max-width: 120rem;
     margin: 0 auto;
     padding: 3rem 2rem;
@@ -1177,7 +1174,7 @@ footer {
 }
 
 .footer-bottom a {
-    color: #efefef;
+    color: var(--background-color);
     text-decoration: none;
 }
 
@@ -1222,7 +1219,7 @@ footer {
     margin-top: 3.5rem;
     margin-bottom: 1.2rem;
     padding-bottom: 0.8rem;
-    border-bottom: 2px solid var(--secundary-color);
+    border-bottom: 2px solid var(--secondary-color);
 }
 
 /*-----PÁRRAFOS-----*/
@@ -1267,7 +1264,7 @@ footer {
 }
 
 .legal a:hover {
-    color: var(--terceary-color);
+    color: var(--tertiary-color);
     text-decoration: underline;
 }
 
@@ -1361,7 +1358,7 @@ footer {
     .banner-day-menu,
     .banner-night-menu {
         height: 40rem;
-        border-bottom: solid 2px #efefef;
+        border-bottom: solid 2px var(--background-color);
         background-position: center;
     }
 
@@ -1464,18 +1461,18 @@ footer {
         padding: 0 1.5rem;
     }
 
-    .gallery-grid{
+    .gallery-grid {
         display: grid;
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
         gap: 1rem;
     }
-    
-    .gallery-grid img{
+
+    .gallery-grid img {
         width: 100%;
         height: 100%;
         object-fit: cover;
     }
-    
+
     .gallery-images {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -1544,7 +1541,7 @@ footer {
 
     .value-row p {
         border-left: none;
-        border-top: 3px solid var(--secundary-color);
+        border-top: 3px solid var(--secondary-color);
         padding: 8px 0 0;
         font-size: 1.2rem;
         text-align: left;
@@ -1563,7 +1560,7 @@ footer {
     }
 
     .essence-item {
-        border-bottom: 3px solid var(--secundary-color);
+        border-bottom: 3px solid var(--secondary-color);
         padding: 35px 15px;
     }
 
