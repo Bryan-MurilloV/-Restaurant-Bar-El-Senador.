@@ -1,0 +1,118 @@
+:root {
+    --primary-color: #1b3359;
+    --secondary-color: #8e98cd;
+    --tertiary-color: #e25e25;
+    --background-color: #efefef;
+    --dark-color: #151515;
+}
+
+
+.error-page {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem 2rem;
+    background-color: #efefef;
+    text-align: center;
+}
+
+.error-content {
+    max-width: 700px;
+    width: 100%;
+}
+
+.error-label {
+    display: block;
+    font-size: 1.4rem;
+    letter-spacing: 3px;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.error-content h1 {
+    font-size: clamp(12rem, 25vw, 22rem);
+    line-height: 1;
+    color: #1b3359;
+    margin: 0;
+    font-weight: 800;
+}
+
+.error-content h2 {
+    font-size: 3rem;
+    color: #1b3359;
+    margin: 2rem 0 1.5rem;
+}
+
+.error-content p {
+    font-size: 1.6rem;
+    line-height: 1.7;
+    color: #555;
+    max-width: 550px;
+    margin: 0 auto 3rem;
+}
+
+.btn-home {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem 3rem;
+    background-color: #e25e25;
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all .3s ease;
+}
+
+.btn-home:hover {
+    background-color: #1b3359;
+    transform: translateY(-3px);
+}
+
+.error-decoration {
+    display: block;
+    margin-top: 6rem;
+    font-size: 1.3rem;
+    letter-spacing: 4px;
+    color: var(--primary-color);
+}
+
+.footer-404 {
+    background-color: #1b3359;
+    padding: 2rem;
+    text-align: center;
+}
+
+.footer-404 p {
+    color: #fff;
+    font-size: 1.3rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .error-page {
+        min-height: 70vh;
+        padding: 4rem 2rem;
+    }
+
+    .error-content h2 {
+        font-size: 2.3rem;
+    }
+
+    .error-content p {
+        font-size: 1.4rem;
+    }
+
+    .error-decoration {
+        font-size: 1rem;
+        letter-spacing: 2px;
+        margin-top: 4rem;
+    }
+
+}
